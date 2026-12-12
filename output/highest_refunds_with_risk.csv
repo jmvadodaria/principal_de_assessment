@@ -1,0 +1,4 @@
+merchant_id,merchant_name,refund_percentage,relevant_risk_level,latest_screening_result
+M104,Harbor Retail,41.67,HIGH,POSSIBLE_MATCH
+M102,Cedar Goods,23.53,MEDIUM,CONFIRMED_MATCH
+M104,Harbor Retail,,MEDIUM,POSSIBLE_MATCH

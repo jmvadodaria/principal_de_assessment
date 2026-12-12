@@ -1,0 +1,4 @@
+merchant_id,merchant_name,completed_sales_usd,completed_refund_usd,refund_percentage,relevant_risk_level,latest_screening_result
+M104,Harbor Retail,1200.0,500.0,41.67,HIGH,POSSIBLE_MATCH
+M106,Northline Market,600.0,150.0,25.0,MEDIUM,CLEAR
+M102,Cedar Goods,425.0,100.0,23.53,MEDIUM,CONFIRMED_MATCH
